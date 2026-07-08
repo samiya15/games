@@ -15,6 +15,7 @@ public class SceneLoader : MonoBehaviour
 
     public void QuitGame()
     {
+        Debug.Log("Quit button pressed");
         Application.Quit();
     }
 }
